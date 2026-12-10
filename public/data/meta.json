@@ -1,38 +1,36 @@
 {
- "generated_at": "2026-12-09T19:06+00:00",
- "listing_count": 691,
+ "generated_at": "2026-12-10T21:00+00:00",
+ "listing_count": 689,
  "waverley": {
   "name": "Edinburgh Waverley",
   "lat": 55.95196,
   "lng": -3.18992
  },
- "errors": {
-  "osm_transit": "all Overpass servers failed: https://overpass-api.de/api/interpreter: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter | https://overpass-api.de/api/interpreter: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter | https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0) | https://maps.mail.ru/osm/tools/overpass/api/interpreter: 504 Server Error: Gateway Time-out for url: https://maps.mail.ru/osm/tools/over"
- },
+ "errors": {},
  "sources": {
   "catchments": {
    "detail": "ND: https://edinburghcouncilmaps.info/arcgis/rest/services/AdminBoundaries/MiscBoundaries/MapServer/6; RC: https://edinburghcouncilmaps.info/arcgis/rest/services/AdminBoundaries/MiscBoundaries/MapServer/7",
-   "updated": "2026-12-09T18:56+00:00"
+   "updated": "2026-12-10T20:51+00:00"
   },
   "osm_transit": {
-   "updated": "2026-12-01T23:52+00:00"
+   "updated": "2026-12-10T20:52+00:00"
   },
   "gtfs": {
-   "updated": "2026-12-09T18:58+00:00",
+   "updated": "2026-12-10T20:53+00:00",
    "service_date": "2026-12-16"
   },
   "espc": {
-   "updated": "2026-12-09T19:04+00:00"
+   "updated": "2026-12-10T20:58+00:00"
   },
   "simd": {
-   "updated": "2026-12-09T18:56+00:00",
+   "updated": "2026-12-10T20:51+00:00",
    "detail": "https://maps.gov.scot/server/rest/services/ScotGov/PeopleSociety/MapServer/7/query"
   },
   "auctions": {
-   "updated": "2026-12-09T19:06+00:00"
+   "updated": "2026-12-10T21:00+00:00"
   },
   "primary_catchments": {
-   "updated": "2026-12-09T18:56+00:00"
+   "updated": "2026-12-10T20:51+00:00"
   }
  },
  "travel_assumptions": {
