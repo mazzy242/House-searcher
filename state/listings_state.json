@@ -4763,9 +4763,9 @@
   "address": "58 Parkhead View, Edinburgh, EH11 4RT",
   "postcode": "EH11 4RT",
   "bedrooms": 2,
-  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/587796/MainImage/587796_0.202609280836.jpg&width=1200&height=800",
-  "price": 150000,
-  "price_qualifier": "Offers Over",
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/587796/MainImage/587796_0.202612161535.jpg&width=1200&height=800",
+  "price": 160000,
+  "price_qualifier": "Fixed Price",
   "property_type": "flat",
   "detached": false,
   "garage": false,
@@ -4774,13 +4774,24 @@
    [
     "2026-09-29",
     150000
+   ],
+   [
+    "2026-12-16",
+    160000
    ]
   ],
-  "fetched": "2026-09-29",
+  "fetched": "2026-12-16",
   "first_seen": "2026-09-29",
   "active": false,
-  "last_seen": "2026-10-08",
-  "excluded": "no longer listed"
+  "last_seen": "2026-12-16",
+  "excluded": "flat",
+  "bathrooms": 1,
+  "floor_area_m2": 54,
+  "epc": {
+   "band": "D"
+  },
+  "plot_parsed": true,
+  "parser_version": 4
  },
  "36412815": {
   "id": "36412815",
@@ -5640,7 +5651,7 @@
   "first_seen": "2026-09-29",
   "active": false,
   "last_seen": "2026-12-16",
-  "excluded": "flat"
+  "excluded": "no longer listed"
  },
  "36411884": {
   "id": "36411884",
@@ -12110,7 +12121,7 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-09-29",
-  "active": true,
+  "active": false,
   "last_seen": "2026-12-16",
   "bathrooms": 2,
   "floor_area_m2": 81,
@@ -12118,7 +12129,8 @@
   "epc": {
    "band": "C"
   },
-  "plot_parsed": true
+  "plot_parsed": true,
+  "excluded": "no longer listed"
  },
  "36376144": {
   "id": "36376144",
@@ -23922,7 +23934,7 @@
   "fetched": "2026-09-29",
   "first_seen": "2026-09-29",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36405091": {
@@ -44031,7 +44043,7 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-09-29",
-  "active": true,
+  "active": false,
   "last_seen": "2026-12-16",
   "bathrooms": 2,
   "floor_area_m2": 150,
@@ -44039,7 +44051,8 @@
   "epc": {
    "band": "B"
   },
-  "plot_parsed": true
+  "plot_parsed": true,
+  "excluded": "no longer listed"
  },
  "36381248": {
   "id": "36381248",
@@ -56325,12 +56338,13 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-09-29",
-  "active": true,
+  "active": false,
   "last_seen": "2026-12-16",
   "epc": {
    "band": "A"
   },
-  "plot_parsed": true
+  "plot_parsed": true,
+  "excluded": "no longer listed"
  },
  "50010452": {
   "id": "50010452",
@@ -62873,8 +62887,9 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-10-03",
-  "active": true,
-  "last_seen": "2026-12-16"
+  "active": false,
+  "last_seen": "2026-12-16",
+  "excluded": "no longer listed"
  },
  "36416564": {
   "id": "36416564",
@@ -74201,8 +74216,9 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-11-16",
-  "active": true,
-  "last_seen": "2026-12-16"
+  "active": false,
+  "last_seen": "2026-12-16",
+  "excluded": "no longer listed"
  },
  "36422549": {
   "id": "36422549",
@@ -76041,7 +76057,7 @@
   "fetched": "2026-11-16",
   "first_seen": "2026-11-16",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36422392": {
@@ -83297,7 +83313,7 @@
   "fetched": "2026-11-16",
   "first_seen": "2026-11-16",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36418362": {
@@ -85461,7 +85477,7 @@
   "fetched": "2026-11-16",
   "first_seen": "2026-11-16",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36375587": {
@@ -86485,7 +86501,7 @@
   "fetched": "2026-11-16",
   "first_seen": "2026-11-16",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36417752": {
@@ -90700,8 +90716,9 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-11-16",
-  "active": true,
-  "last_seen": "2026-12-16"
+  "active": false,
+  "last_seen": "2026-12-16",
+  "excluded": "no longer listed"
  },
  "36418352": {
   "id": "36418352",
@@ -92443,8 +92460,9 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-11-16",
-  "active": true,
-  "last_seen": "2026-12-16"
+  "active": false,
+  "last_seen": "2026-12-16",
+  "excluded": "no longer listed"
  },
  "36422562": {
   "id": "36422562",
@@ -93897,8 +93915,9 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-11-16",
-  "active": true,
-  "last_seen": "2026-12-16"
+  "active": false,
+  "last_seen": "2026-12-16",
+  "excluded": "no longer listed"
  },
  "36418325": {
   "id": "36418325",
@@ -94313,8 +94332,9 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-11-16",
-  "active": true,
-  "last_seen": "2026-12-16"
+  "active": false,
+  "last_seen": "2026-12-16",
+  "excluded": "no longer listed"
  },
  "36413494": {
   "id": "36413494",
@@ -102208,7 +102228,7 @@
   "fetched": "2026-11-24",
   "first_seen": "2026-11-24",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36422648": {
@@ -103541,7 +103561,7 @@
   "fetched": "2026-11-25",
   "first_seen": "2026-11-25",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36406580": {
@@ -104307,7 +104327,7 @@
   "fetched": "2026-11-25",
   "first_seen": "2026-11-25",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36423639": {
@@ -104481,7 +104501,7 @@
   "fetched": "2026-11-26",
   "first_seen": "2026-11-26",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36423721": {
@@ -105801,8 +105821,9 @@
   ],
   "fetched": "2026-12-13",
   "first_seen": "2026-11-27",
-  "active": true,
-  "last_seen": "2026-12-16"
+  "active": false,
+  "last_seen": "2026-12-16",
+  "excluded": "no longer listed"
  },
  "36423734": {
   "id": "36423734",
@@ -106149,7 +106170,7 @@
   "fetched": "2026-11-28",
   "first_seen": "2026-11-28",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36423778": {
@@ -108369,8 +108390,9 @@
   ],
   "fetched": "2026-12-12",
   "first_seen": "2026-12-03",
-  "active": true,
-  "last_seen": "2026-12-16"
+  "active": false,
+  "last_seen": "2026-12-16",
+  "excluded": "no longer listed"
  },
  "36422658": {
   "id": "36422658",
@@ -108955,7 +108977,7 @@
   "fetched": "2026-12-04",
   "first_seen": "2026-12-04",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36423699": {
@@ -109093,7 +109115,7 @@
   "fetched": "2026-12-04",
   "first_seen": "2026-12-04",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "50013700": {
@@ -110488,7 +110510,7 @@
   "fetched": "2026-12-07",
   "first_seen": "2026-12-07",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36423927": {
@@ -110593,7 +110615,7 @@
   "fetched": "2026-12-07",
   "first_seen": "2026-12-07",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36427333": {
@@ -113220,7 +113242,7 @@
   "fetched": "2026-12-10",
   "first_seen": "2026-12-10",
   "active": false,
-  "excluded": "flat",
+  "excluded": "no longer listed",
   "last_seen": "2026-12-16"
  },
  "36427548": {
@@ -115056,6 +115078,634 @@
    [
     "2026-12-16",
     139950
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": true,
+  "last_seen": "2026-12-16"
+ },
+ "50014059": {
+  "id": "50014059",
+  "url": "https://espc.com/property/10-3-moat-street-edinburgh-midlothian-eh14-1pl/50014059",
+  "title": "1 bed first floor flat for sale in Slateford",
+  "lat": 55.931492,
+  "lng": -3.238744,
+  "address": "10/3 Moat Street, Edinburgh, EH14 1PL",
+  "postcode": "EH14 1PL",
+  "price": 160000,
+  "bathrooms": 1,
+  "floor_area_m2": 42,
+  "bedrooms": 1,
+  "image": "https://images.espc.com/espc/property-large/ZGFtOi8vLzY5ZGVkMzJkLWFiZDgtNGUyZS1hMWM2LWQ2ZTYxYTY4MmY0Yg.webp",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH14",
+  "price_history": [
+   [
+    "2026-12-16",
+    160000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "36427314": {
+  "id": "36427314",
+  "url": "https://espc.com/property/114-4-lindsay-road-edinburgh-eh6-4tu/36427314",
+  "title": "2 bed first floor flat for sale in Newhaven",
+  "lat": 55.980801,
+  "lng": -3.192804,
+  "address": "114/4 Lindsay Road, Newhaven, Edinburgh, EH6 4TU",
+  "postcode": "EH6 4TU",
+  "price": 215000,
+  "bathrooms": 2,
+  "floor_area_m2": 68,
+  "bedrooms": 2,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590420/MainImage/590420_0.202612161546.jpg&width=1200&height=800",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH6",
+  "price_history": [
+   [
+    "2026-12-16",
+    215000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "36427465": {
+  "id": "36427465",
+  "url": "https://espc.com/property/10-limefield-gilmerton-edinburgh-eh17-8pf/36427465",
+  "title": "2 bed terraced house for sale in Gilmerton",
+  "lat": 55.90427,
+  "lng": -3.130597,
+  "address": "10 Limefield, Edinburgh, EH17 8PF",
+  "postcode": "EH17 8PF",
+  "price": 175000,
+  "bathrooms": 1,
+  "floor_area_m2": 55,
+  "bedrooms": 2,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590419/MainImage/590419_0.202612161535.jpg&width=1200&height=800",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "terraced",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH17",
+  "price_history": [
+   [
+    "2026-12-16",
+    175000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": true,
+  "last_seen": "2026-12-16"
+ },
+ "36427893": {
+  "id": "36427893",
+  "url": "https://espc.com/property/5-7-rossie-place-leith-edinburgh-eh7-5sf/36427893",
+  "title": "1 bed first floor flat for sale in Leith",
+  "lat": 55.959026,
+  "lng": -3.170907,
+  "address": "5/7 Rossie Place, Edinburgh, EH7 5SF",
+  "postcode": "EH7 5SF",
+  "price": 185000,
+  "bathrooms": 1,
+  "floor_area_m2": 51,
+  "bedrooms": 1,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590415/MainImage/590415_0.202612161555.jpg&width=1200&height=800",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH7",
+  "price_history": [
+   [
+    "2026-12-16",
+    185000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "36427897": {
+  "id": "36427897",
+  "url": "https://espc.com/property/25-17-barnton-grove-edinburgh-eh4-6ez/36427897",
+  "title": "1 bed retirement property for sale in Barnton",
+  "lat": 55.961132,
+  "lng": -3.304271,
+  "address": "25/17 Barnton Grove, Edinburgh, EH4 6EZ",
+  "postcode": "EH4 6EZ",
+  "price": 210000,
+  "bathrooms": 1,
+  "floor_area_m2": 56,
+  "bedrooms": 1,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590416/MainImage/590416_0.202612161525.jpg&width=1200&height=800",
+  "epc": {
+   "band": "B"
+  },
+  "price_qualifier": "Offers Over",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH4",
+  "price_history": [
+   [
+    "2026-12-16",
+    210000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "50014454": {
+  "id": "50014454",
+  "url": "https://espc.com/property/86-fords-road-stenhouse-edinburgh-eh11-3ht/50014454",
+  "title": "2 bed ground floor flat for sale in Stenhouse",
+  "lat": 55.932771,
+  "lng": -3.25364,
+  "address": "86 Fords Road, Edinburgh, EH11 3HT",
+  "postcode": "EH11 3HT",
+  "price": 175000,
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "image": "https://images.espc.com/espc/property-large/ZGFtOi8vL2EyNzk0ZTk4LTZmZTMtNGRkYS05MzI5LTlmY2Y2YTFlYWM3NA.webp",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH11",
+  "price_history": [
+   [
+    "2026-12-16",
+    175000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "50014452": {
+  "id": "50014452",
+  "url": "https://espc.com/property/6-1-orwell-terrace-dalry-edinburgh-eh11-2dz/50014452",
+  "title": "1 bed flat for sale in Dalry",
+  "lat": 55.942807,
+  "lng": -3.220661,
+  "address": "6/1, Orwell Terrace, Edinburgh, EH11 2DZ",
+  "postcode": "EH11 2DZ",
+  "price": 205000,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "image": "https://images.espc.com/espc/property-large/ZGFtOi8vL2I1Yzk0Y2ZiLTM5NDEtNDQyZS1hYWU0LTAwNWFjOTFkMTFlMg.webp",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH11",
+  "price_history": [
+   [
+    "2026-12-16",
+    205000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "36423630": {
+  "id": "36423630",
+  "url": "https://espc.com/property/3-2-bailie-grove-brunstane-eh15-3bs/36423630",
+  "title": "2 bed ground floor flat for sale in Brunstane",
+  "lat": 55.942245,
+  "lng": -3.112605,
+  "address": "3/2 Bailie Grove, Edinburgh, EH15 3BS",
+  "postcode": "EH15 3BS",
+  "price": 140000,
+  "bathrooms": 1,
+  "floor_area_m2": 55,
+  "bedrooms": 2,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590413/MainImage/590413_0.202612161455.jpg&width=1200&height=800",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH15",
+  "price_history": [
+   [
+    "2026-12-16",
+    140000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "36427467": {
+  "id": "36427467",
+  "url": "https://espc.com/property/4-2-allanfield-place-leith-edinburgh-eh7-5aj/36427467",
+  "title": "2 bed first floor flat for sale in Leith",
+  "lat": 55.961277,
+  "lng": -3.174115,
+  "address": "4/2 Allanfield Place, Edinburgh, EH7 5AJ",
+  "postcode": "EH7 5AJ",
+  "price": 240000,
+  "bathrooms": 2,
+  "floor_area_m2": 54,
+  "bedrooms": 2,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590411/MainImage/590411_0.202612161206.jpg&width=1200&height=800",
+  "epc": {
+   "band": "B"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH7",
+  "price_history": [
+   [
+    "2026-12-16",
+    240000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "50014004": {
+  "id": "50014004",
+  "url": "https://espc.com/property/5-1f4-elliot-street-edinburgh-midlothian-eh7-5lu/50014004",
+  "title": "1 bed first floor flat for sale in Easter Road",
+  "lat": 55.961767,
+  "lng": -3.173235,
+  "address": "8/5 Elliot Street, Edinburgh, EH7 5LU",
+  "postcode": "EH7 5LU",
+  "price": 150000,
+  "bathrooms": 1,
+  "floor_area_m2": 41,
+  "bedrooms": 1,
+  "image": "https://images.espc.com/espc/property-large/ZGFtOi8vLzNlOTBiMmY0LTk2NmEtNDY4ZS04NGYzLWZkYWJiOTYxYjE3ZQ.webp",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "flags": [
+   "motivated"
+  ],
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH7",
+  "price_history": [
+   [
+    "2026-12-16",
+    150000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "36427877": {
+  "id": "36427877",
+  "url": "https://espc.com/property/30-9-millar-crescent-edinburgh-eh10-5hh/36427877",
+  "title": "2 bed third floor flat for sale in Morningside",
+  "lat": 55.927368,
+  "lng": -3.210893,
+  "address": "30/9 Millar Crescent, Edinburgh, EH10 5HH",
+  "postcode": "EH10 5HH",
+  "price": 350000,
+  "bathrooms": 1,
+  "floor_area_m2": 76,
+  "bedrooms": 2,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590410/MainImage/590410_0.202612161034.jpg&width=1200&height=800",
+  "epc": {
+   "band": "D"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH10",
+  "price_history": [
+   [
+    "2026-12-16",
+    350000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "36427875": {
+  "id": "36427875",
+  "url": "https://espc.com/property/49-rannoch-road-edinburgh-eh4-7ej/36427875",
+  "title": "2 bed semi-detached house for sale in Clermiston",
+  "lat": 55.953476,
+  "lng": -3.282759,
+  "address": "49 Rannoch Road, Edinburgh, EH4 7EJ",
+  "postcode": "EH4 7EJ",
+  "price": 235000,
+  "bathrooms": 1,
+  "floor_area_m2": 73,
+  "bedrooms": 2,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590408/MainImage/590408_0.202612161510.jpg&width=1200&height=800",
+  "epc": {
+   "band": "D"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "semi-detached",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH4",
+  "price_history": [
+   [
+    "2026-12-16",
+    235000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": true,
+  "last_seen": "2026-12-16"
+ },
+ "36417663": {
+  "id": "36417663",
+  "url": "https://espc.com/property/5-balfour-street-edinburgh-eh6-5by/36417663",
+  "title": "1 bed maindoor flat for sale in Leith Walk",
+  "lat": 55.965759,
+  "lng": -3.17648,
+  "address": "5 Balfour Street, Edinburgh, EH6 5BY",
+  "postcode": "EH6 5BY",
+  "price": 175000,
+  "bathrooms": 1,
+  "floor_area_m2": 44,
+  "bedrooms": 1,
+  "image": "https://images.espc.com/espc/property-large/ZGFtOi8vLzhjZjE5MDhmLTc3MDgtNDgwZi1iMmQ4LTc1MmQ5NDM0ZWRiZQ.webp",
+  "epc": {
+   "band": "D"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH6",
+  "price_history": [
+   [
+    "2026-12-16",
+    175000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "50014103": {
+  "id": "50014103",
+  "url": "https://espc.com/property/34-pf2-balfour-street-edinburgh-midlothian-eh6-5ep/50014103",
+  "title": "2 bed ground floor flat for sale in Leith",
+  "lat": 55.966735,
+  "lng": -3.177086,
+  "address": "34/2 Balfour Street, Edinburgh, EH6 5EP",
+  "postcode": "EH6 5EP",
+  "price": 220000,
+  "bathrooms": 1,
+  "floor_area_m2": 55,
+  "bedrooms": 2,
+  "image": "https://images.espc.com/espc/property-large/ZGFtOi8vLzhiY2VkMDk3LTkxMDMtNGYzZi1iYWM4LWE1ZWNmZGM3MzYyOQ.webp",
+  "epc": {
+   "band": "D"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "flat",
+  "detached": false,
+  "flags": [
+   "motivated"
+  ],
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH6",
+  "price_history": [
+   [
+    "2026-12-16",
+    220000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "36427334": {
+  "id": "36427334",
+  "url": "https://espc.com/property/12-sighthill-terrace-sighthill-edinburgh-eh11-4pe/36427334",
+  "title": "3 bed upper flat for sale in Sighthill",
+  "lat": 55.921585,
+  "lng": -3.284433,
+  "address": "12 Sighthill Terrace, Sighthill, Edinburgh, EH11 4PE",
+  "postcode": "EH11 4PE",
+  "price": 180000,
+  "bathrooms": 1,
+  "floor_area_m2": 79,
+  "bedrooms": 3,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590278/MainImage/590278_0.202612161505.jpg&width=1200&height=800",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Fixed Price",
+  "property_type": "flat",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH11",
+  "price_history": [
+   [
+    "2026-12-16",
+    180000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": false,
+  "excluded": "flat",
+  "last_seen": "2026-12-16"
+ },
+ "36427891": {
+  "id": "36427891",
+  "url": "https://espc.com/property/55-galt-terrace-musselburgh-eh21-8du/36427891",
+  "title": "3 bed end terraced house for sale in Musselburgh",
+  "lat": 55.939468,
+  "lng": -3.021728,
+  "address": "55 Galt Terrace, MUSSELBURGH, EH21 8DU",
+  "postcode": "EH21 8DU",
+  "price": 210000,
+  "bathrooms": 1,
+  "floor_area_m2": 86,
+  "bedrooms": 3,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590414/MainImage/590414_0.202612161310.jpg&width=1200&height=800",
+  "epc": {
+   "band": "D"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "terraced",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH21",
+  "price_history": [
+   [
+    "2026-12-16",
+    210000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": true,
+  "last_seen": "2026-12-16"
+ },
+ "36427472": {
+  "id": "36427472",
+  "url": "https://espc.com/property/20-millcraig-avenue-winchburgh-eh52-6gn/36427472",
+  "title": "4 bed townhouse for sale in Winchburgh",
+  "lat": 55.960953,
+  "lng": -3.469878,
+  "address": "20 Millcraig Avenue, Winchburgh, EH52 6GN",
+  "postcode": "EH52 6GN",
+  "price": 310000,
+  "bathrooms": 2,
+  "floor_area_m2": 113,
+  "bedrooms": 4,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590422/MainImage/590422_0.202612161546.jpg&width=1200&height=800",
+  "epc": {
+   "band": "B"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "townhouse",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH52",
+  "price_history": [
+   [
+    "2026-12-16",
+    310000
+   ]
+  ],
+  "fetched": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "active": true,
+  "last_seen": "2026-12-16"
+ },
+ "36427905": {
+  "id": "36427905",
+  "url": "https://espc.com/property/1-charles-street-dunfermline-ky11-4st/36427905",
+  "title": "5 bed detached house for sale in Dunfermline",
+  "lat": 56.0672,
+  "lng": -3.44764,
+  "address": "1 Charles Street, Dunfermline, KY11 4ST",
+  "postcode": "KY11 4ST",
+  "price": 585000,
+  "bathrooms": 4,
+  "bedrooms": 5,
+  "image": "https://espc.com/images?i=https://media.scottishhomereports.com/MediaServer/PropertyMarketing/590423/MainImage/590423_0.202612161532.jpg&width=1200&height=800",
+  "epc": {
+   "band": "C"
+  },
+  "price_qualifier": "Offers Over",
+  "property_type": "detached",
+  "detached": true,
+  "floor_area_m2": 246,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": true,
+  "district": "KY11",
+  "price_history": [
+   [
+    "2026-12-16",
+    585000
    ]
   ],
   "fetched": "2026-12-16",
