@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T22:42+00:00",
- "listing_count": 669,
+ "generated_at": "2026-12-16T01:16+00:00",
+ "listing_count": 674,
  "waverley": {
   "name": "Edinburgh Waverley",
   "lat": 55.95196,
@@ -10,27 +10,27 @@
  "sources": {
   "catchments": {
    "detail": "ND: https://edinburghcouncilmaps.info/arcgis/rest/services/AdminBoundaries/MiscBoundaries/MapServer/6; RC: https://edinburghcouncilmaps.info/arcgis/rest/services/AdminBoundaries/MiscBoundaries/MapServer/7",
-   "updated": "2026-12-14T22:35+00:00"
+   "updated": "2026-12-16T01:08+00:00"
   },
   "osm_transit": {
    "updated": "2026-12-10T20:52+00:00"
   },
   "gtfs": {
-   "updated": "2026-12-14T22:35+00:00",
+   "updated": "2026-12-16T01:09+00:00",
    "service_date": "2026-12-17"
   },
   "espc": {
-   "updated": "2026-12-14T22:41+00:00"
+   "updated": "2026-12-16T01:15+00:00"
   },
   "simd": {
-   "updated": "2026-12-14T22:35+00:00",
+   "updated": "2026-12-16T01:08+00:00",
    "detail": "https://maps.gov.scot/server/rest/services/ScotGov/PeopleSociety/MapServer/7/query"
   },
   "auctions": {
-   "updated": "2026-12-14T22:42+00:00"
+   "updated": "2026-12-16T01:16+00:00"
   },
   "primary_catchments": {
-   "updated": "2026-12-14T22:35+00:00"
+   "updated": "2026-12-16T01:08+00:00"
   }
  },
  "travel_assumptions": {
