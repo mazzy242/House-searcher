@@ -1,33 +1,35 @@
 {
- "generated_at": "2026-12-16T16:04+00:00",
- "listing_count": 669,
+ "generated_at": "2026-12-17T11:48+00:00",
+ "listing_count": 668,
  "waverley": {
   "name": "Edinburgh Waverley",
   "lat": 55.95196,
   "lng": -3.18992
  },
- "errors": {},
+ "errors": {
+  "primary_catchments": "503 Server Error: Service Unavailable: Back-end server is at capacity for url: https://edinburghcouncilmaps.info/arcgis/rest/services/AdminBoundaries/MiscBoundaries/MapServer/4/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&returnGeometry=true&resultOffset=0&resultRecordCount=1000&maxAllowableOffset=3e-05&geometryPrecision=5"
+ },
  "sources": {
   "catchments": {
-   "detail": "ND: https://edinburghcouncilmaps.info/arcgis/rest/services/AdminBoundaries/MiscBoundaries/MapServer/6; RC: https://edinburghcouncilmaps.info/arcgis/rest/services/AdminBoundaries/MiscBoundaries/MapServer/7",
-   "updated": "2026-12-16T15:58+00:00"
+   "detail": "Bundled City of Edinburgh Council catchments (c.2014) - live fetch failed",
+   "updated": "2026-12-17T11:40+00:00"
   },
   "osm_transit": {
    "updated": "2026-12-10T20:52+00:00"
   },
   "gtfs": {
-   "updated": "2026-12-16T15:58+00:00",
-   "service_date": "2026-12-17"
+   "updated": "2026-12-17T11:41+00:00",
+   "service_date": "2026-12-22"
   },
   "espc": {
-   "updated": "2026-12-16T16:04+00:00"
+   "updated": "2026-12-17T11:47+00:00"
   },
   "simd": {
-   "updated": "2026-12-16T15:58+00:00",
+   "updated": "2026-12-17T11:40+00:00",
    "detail": "https://maps.gov.scot/server/rest/services/ScotGov/PeopleSociety/MapServer/7/query"
   },
   "auctions": {
-   "updated": "2026-12-16T16:04+00:00"
+   "updated": "2026-12-17T11:48+00:00"
   },
   "primary_catchments": {
    "updated": "2026-12-16T15:58+00:00"
