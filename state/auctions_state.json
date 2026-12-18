@@ -1,226 +1,4 @@
 {
- "auc-auctionhouse-154685": {
-  "id": "auc-auctionhouse-154685",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154685",
-  "title": "1 bed flat at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/960352",
-  "price": 5385,
-  "bedrooms": 1,
-  "postcode": "PA34 4HU",
-  "address": "Flat 2/2, 10 Soroba Road, Oban, Argyll And Bute PA34 4HU",
-  "property_type": "flat",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "PA34",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "fetched": "2026-12-17",
-  "first_seen": "2026-11-16",
-  "active": false,
-  "excluded": "flat"
- },
- "auc-auctionhouse-154691": {
-  "id": "auc-auctionhouse-154691",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154691",
-  "title": "3 bed flat at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/960474",
-  "price": 115000,
-  "bedrooms": 3,
-  "postcode": "G52 2LE",
-  "address": "58 Yair Drive, Glasgow, Glasgow City G52 2LE",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "G52",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "property_type": "flat",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-11-16",
-  "active": false,
-  "excluded": "flat"
- },
- "auc-auctionhouse-154696": {
-  "id": "auc-auctionhouse-154696",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154696",
-  "title": "2 bed flat at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/960552",
-  "price": 10200,
-  "bedrooms": 2,
-  "postcode": "CF15 8LH",
-  "address": "8 Graigwen, Morganstown, Cardiff, Cardiff CF15 8LH",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "CF15",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "flat",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-11-16",
-  "active": false,
-  "excluded": "flat"
- },
- "auc-auctionhouse-154780": {
-  "id": "auc-auctionhouse-154780",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154780",
-  "title": "1 bed flat at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/961746",
-  "bedrooms": 1,
-  "postcode": "G81 2TU",
-  "address": "Flat 1/2, 377 Kilbowie Road, Clydebank, West Dunbartonshire G81 2TU",
-  "property_type": "flat",
-  "detached": false,
-  "epc": {
-   "band": "E"
-  },
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "G81",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "fetched": "2026-12-17",
-  "first_seen": "2026-11-18",
-  "active": false,
-  "excluded": "flat"
- },
- "auc-auctionhouse-154755": {
-  "id": "auc-auctionhouse-154755",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154755",
-  "title": "2 bed cottage at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/961363",
-  "bedrooms": 2,
-  "postcode": "IV2 7JQ",
-  "address": "Chestnut Cottage, Dalcross, Inverness, Highland IV2 7JQ",
-  "property_type": "cottage",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "IV2",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "fetched": "2026-12-17",
-  "first_seen": "2026-11-19",
-  "active": false,
-  "excluded": "district IV2"
- },
- "auc-auctionhouse-154997": {
-  "id": "auc-auctionhouse-154997",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154997",
-  "title": "2 bed house at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/964391",
-  "price": 69000,
-  "bedrooms": 2,
-  "postcode": "KY3 9AS",
-  "address": "Silver Tassie, 86 High Street, Burntisland, Fife KY3 9AS",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "KY3",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "house",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-11-20",
-  "active": true,
-  "excluded": null,
-  "lat": 56.058777,
-  "lng": -3.235325,
-  "approx_location": true
- },
- "auc-auctionhouse-154697": {
-  "id": "auc-auctionhouse-154697",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154697",
-  "title": "house at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/960561",
-  "price": 14000,
-  "postcode": "PA31 8LZ",
-  "address": "5 Argyll Street, Lochgilphead, Argyll And Bute PA31 8LZ",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "PA31",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "house",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-11-23",
-  "active": false,
-  "excluded": "bedrooms unknown"
- },
- "auc-auctionhouse-154676": {
-  "id": "auc-auctionhouse-154676",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154676",
-  "title": "1 bed flat at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/960195",
-  "bedrooms": 1,
-  "postcode": "DG10 9FA",
-  "address": "Flat 5, Old Moffat Academy, Academy Road, Moffat, Dumfries And Galloway DG10 9FA",
-  "property_type": "flat",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "DG10",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "fetched": "2026-12-17",
-  "first_seen": "2026-11-25",
-  "active": false,
-  "excluded": "flat"
- },
  "auc-futurepropertyauctions-14524035": {
   "id": "auc-futurepropertyauctions-14524035",
   "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14524035",
@@ -239,43 +17,15 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "plot_acres": 0.22,
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-11-29",
   "active": false,
   "excluded": "district EH46"
- },
- "auc-auctionhouse-155197": {
-  "id": "auc-auctionhouse-155197",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/155197",
-  "title": "3 bed cottage at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/967035",
-  "bedrooms": 3,
-  "postcode": "KY1 4TF",
-  "address": "Wemyssfield Cottage, East Wemyss, Kirkcaldy, Fife KY1 4TF",
-  "property_type": "cottage",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "KY1",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-04",
-  "active": false,
-  "excluded": "district KY1"
  },
  "auc-auctionhouse-155316": {
   "id": "auc-auctionhouse-155316",
@@ -298,7 +48,7 @@
    "basis": "Guide price"
   },
   "property_type": "terraced",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-04",
   "active": true,
   "excluded": null,
@@ -327,7 +77,7 @@
    "basis": "Guide price"
   },
   "property_type": "terraced",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-04",
   "active": true,
   "excluded": null,
@@ -358,7 +108,7 @@
    "needs_work"
   ],
   "property_type": "semi-detached",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-04",
   "active": false,
   "excluded": "district KY8"
@@ -388,7 +138,7 @@
    "needs_work"
   ],
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-04",
   "active": true,
   "excluded": null,
@@ -418,7 +168,7 @@
   },
   "property_type": "house",
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-04",
   "active": true,
   "excluded": null,
@@ -447,39 +197,10 @@
    "basis": "Guide price"
   },
   "property_type": "house",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-04",
   "active": false,
   "excluded": "bedrooms unknown"
- },
- "auc-auctionhouse-155277": {
-  "id": "auc-auctionhouse-155277",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/155277",
-  "title": "4 bed maisonette at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/968324",
-  "price": 14958,
-  "bedrooms": 4,
-  "postcode": "AB30 1AH",
-  "address": "15 High Street, Laurencekirk, Aberdeenshire AB30 1AH",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "AB30",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "maisonette",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-07",
-  "active": false,
-  "excluded": "flat"
  },
  "auc-auctionhouse-155335": {
   "id": "auc-auctionhouse-155335",
@@ -501,7 +222,7 @@
    "date": "2027-01-28",
    "basis": "Guide price"
   },
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-07",
   "active": false,
   "excluded": "flat"
@@ -523,7 +244,7 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-28",
    "basis": "Guide price"
   },
   "flags": [
@@ -531,7 +252,7 @@
   ],
   "property_type": "detached",
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-09",
   "active": true,
   "excluded": null
@@ -553,44 +274,15 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "plot_acres": 0.68,
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-09",
   "active": true,
   "excluded": null
- },
- "auc-auctionhouse-154851": {
-  "id": "auc-auctionhouse-154851",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154851",
-  "title": "5 bed villa at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/962756",
-  "bedrooms": 5,
-  "postcode": "AB15 8UL",
-  "address": "12 Huxterstone Terrace, Kingswells, Aberdeen, Aberdeen City AB15 8UL",
-  "detached": false,
-  "floor_area_m2": 177,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "AB15",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "villa",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-09",
-  "active": false,
-  "excluded": "district AB15"
  },
  "auc-futurepropertyauctions-14487026": {
   "id": "auc-futurepropertyauctions-14487026",
@@ -611,7 +303,7 @@
    "date": "2027-01-07",
    "basis": "Guide price"
   },
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-12",
   "active": false,
   "excluded": "bedrooms unknown"
@@ -632,44 +324,16 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "flags": [
    "needs_work"
   ],
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-13",
   "active": false,
   "excluded": "bedrooms unknown"
- },
- "auc-futurepropertyauctions-14514583": {
-  "id": "auc-futurepropertyauctions-14514583",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14514583",
-  "title": "Plot / land at auction",
-  "price": 1000,
-  "postcode": "EH30 9JX",
-  "address": "Site at Station Road, Dalmeny, Edinburgh",
-  "detached": false,
-  "floor_area_m2": 82,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "EH30",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "kind": "plot",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-13",
-  "active": true,
-  "excluded": null,
-  "lat": 55.987081,
-  "lng": -3.387576,
-  "approx_location": true
  },
  "auc-futurepropertyauctions-14287956": {
   "id": "auc-futurepropertyauctions-14287956",
@@ -688,11 +352,11 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-13",
   "active": false,
   "excluded": "district TD2"
@@ -714,106 +378,15 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "plot_acres": 1.18,
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-13",
   "active": true,
   "excluded": null
- },
- "auc-futurepropertyauctions-14528081": {
-  "id": "auc-futurepropertyauctions-14528081",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14528081",
-  "title": "detached at auction",
-  "lat": 55.466579,
-  "lng": -2.3522493,
-  "price": 15000,
-  "postcode": "TD5 8AL",
-  "address": "Hownam Church Hownam, Kelso, Roxburghshire, Scottish Borders",
-  "detached": false,
-  "floor_area_m2": 122,
-  "epc": {
-   "band": "D"
-  },
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "TD5",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "property_type": "detached",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-14",
-  "active": false,
-  "excluded": "bedrooms unknown"
- },
- "auc-futurepropertyauctions-14500405": {
-  "id": "auc-futurepropertyauctions-14500405",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14500405",
-  "title": "Plot / land at auction",
-  "lat": 55.917213158891435,
-  "lng": -3.483016064001465,
-  "price": 130000,
-  "postcode": "EH53 0LQ",
-  "address": "24.5 Acre Site at Roman Camp, Broxburn, West Lothian",
-  "detached": false,
-  "plot_acres": 24.5,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "EH53",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "kind": "plot",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-14",
-  "active": true,
-  "excluded": null
- },
- "auc-futurepropertyauctions-14524426": {
-  "id": "auc-futurepropertyauctions-14524426",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14524426",
-  "title": "6 bed house at auction",
-  "lat": 55.427156,
-  "lng": -2.7798946,
-  "price": 168000,
-  "bedrooms": 6,
-  "postcode": "TD9 9NR",
-  "address": "The Buccleuch, Trinity Street, Hawick",
-  "detached": false,
-  "floor_area_m2": 639,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "TD9",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "house",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-14",
-  "active": false,
-  "excluded": "district TD9"
  },
  "auc-futurepropertyauctions-14530189": {
   "id": "auc-futurepropertyauctions-14530189",
@@ -835,11 +408,11 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "property_type": "detached",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": false,
   "excluded": "district TD5"
@@ -866,13 +439,13 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "flags": [
    "needs_work"
   ],
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": false,
   "excluded": "1 bedroom"
@@ -894,41 +467,14 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": false,
   "excluded": "district TD2"
- },
- "auc-futurepropertyauctions-14528829": {
-  "id": "auc-futurepropertyauctions-14528829",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14528829",
-  "title": "Plot / land at auction",
-  "lat": 55.655996,
-  "lng": -3.1953015,
-  "price": 24000,
-  "postcode": "EH45 8GA",
-  "address": "Land with PLANNING PERMISSION at Ballantyne Place, Peebles",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "EH45",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2027-01-07",
-   "basis": "Guide price"
-  },
-  "property_type": "detached",
-  "kind": "plot",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-16",
-  "active": false,
-  "excluded": "district EH45"
  },
  "auc-futurepropertyauctions-14513971": {
   "id": "auc-futurepropertyauctions-14513971",
@@ -948,45 +494,13 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": false,
   "excluded": "bedrooms unknown"
- },
- "auc-futurepropertyauctions-14498399": {
-  "id": "auc-futurepropertyauctions-14498399",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14498399",
-  "title": "Plot / land at auction",
-  "lat": 55.932712,
-  "lng": -3.4698424,
-  "price": 97000,
-  "bedrooms": 4,
-  "postcode": "EH52 5QR",
-  "address": "Plot 1 at Station Road, Broxburn, West Lothian",
-  "detached": false,
-  "floor_area_m2": 478,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "EH52",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "detached",
-  "kind": "plot",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-16",
-  "active": true,
-  "excluded": null
  },
  "auc-futurepropertyauctions-14511302": {
   "id": "auc-futurepropertyauctions-14511302",
@@ -1004,10 +518,10 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": true,
   "excluded": null,
@@ -1033,126 +547,17 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "plot_acres": 0.18,
   "flags": [
    "needs_work"
   ],
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": false,
   "excluded": "bedrooms unknown"
- },
- "auc-futurepropertyauctions-14504434": {
-  "id": "auc-futurepropertyauctions-14504434",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14504434",
-  "title": "Plot / land at auction",
-  "lat": 55.773325,
-  "lng": -2.8491394,
-  "price": 104000,
-  "postcode": "TD2 6PU",
-  "address": "Forestry Land, Hartside Wood, Lauder, Scottish Borders",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "TD2",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "plot_acres": 22.0,
-  "kind": "plot",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-16",
-  "active": false,
-  "excluded": "district TD2"
- },
- "auc-futurepropertyauctions-14529152": {
-  "id": "auc-futurepropertyauctions-14529152",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14529152",
-  "title": "Plot / land at auction",
-  "lat": 55.81332,
-  "lng": -3.45433,
-  "price": 95000,
-  "postcode": "EH27 8DH",
-  "address": "Colzium Cottage, Paddock and Barns, Kirknewton",
-  "property_type": "cottage",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "EH27",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "plot_acres": 10.63,
-  "kind": "plot",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-16",
-  "active": true,
-  "excluded": null
- },
- "auc-auctionhouse-155000": {
-  "id": "auc-auctionhouse-155000",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/155000",
-  "title": "1 bed house at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/964447",
-  "bedrooms": 1,
-  "postcode": "AB11 9NX",
-  "address": "Block of Flats, 355 Victoria Road, Aberdeen, Aberdeenshire AB11 9NX",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "AB11",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "house",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-16",
-  "active": false,
-  "excluded": "1 bedroom"
- },
- "auc-auctionhouse-154967": {
-  "id": "auc-auctionhouse-154967",
-  "url": "https://www.auctionhouse.co.uk/scotland/auction/lot/154967",
-  "title": "3 bed flat at auction",
-  "image": "https://www.auctionhouse.co.uk/lot-image/972577",
-  "price": 385000,
-  "bedrooms": 3,
-  "postcode": "EH7 5BJ",
-  "address": "1 East Montgomery Place, Hillside, Edinburgh, City Of Edinburgh EH7 5BJ",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "EH7",
-  "source": "auction",
-  "auction": {
-   "house": "Auction House Scotland",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "property_type": "flat",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-16",
-  "active": false,
-  "excluded": "flat"
  },
  "auc-auctionhouse-155346": {
   "id": "auc-auctionhouse-155346",
@@ -1176,7 +581,7 @@
    "basis": "Guide price"
   },
   "property_type": "flat",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": false,
   "excluded": "flat"
@@ -1207,7 +612,7 @@
    "needs_work"
   ],
   "property_type": "terraced",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": false,
   "excluded": "district PA2"
@@ -1233,7 +638,7 @@
    "basis": "Guide price"
   },
   "property_type": "maisonette",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": false,
   "excluded": "flat"
@@ -1259,7 +664,7 @@
    "basis": "Guide price"
   },
   "property_type": "house",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-16",
   "active": true,
   "excluded": null,
@@ -1285,10 +690,10 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-17",
   "active": false,
   "excluded": "bedrooms unknown"
@@ -1310,44 +715,15 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "plot_acres": 12.0,
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-17",
   "active": false,
   "excluded": "district TD2"
- },
- "auc-futurepropertyauctions-14519309": {
-  "id": "auc-futurepropertyauctions-14519309",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14519309",
-  "title": "3 bed flat at auction",
-  "price": 125000,
-  "bedrooms": 3,
-  "postcode": "DG12 6DS",
-  "address": "2-4 Church Street, Annan",
-  "detached": false,
-  "floor_area_m2": 83,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "DG12",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "flat",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-17",
-  "active": false,
-  "excluded": "flat"
  },
  "auc-futurepropertyauctions-14529917": {
   "id": "auc-futurepropertyauctions-14529917",
@@ -1367,74 +743,11 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "kind": "plot",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-17",
-  "active": true,
-  "excluded": null
- },
- "auc-futurepropertyauctions-14478815": {
-  "id": "auc-futurepropertyauctions-14478815",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14478815",
-  "title": "Plot / land at auction",
-  "lat": 55.91535,
-  "lng": -3.0884243,
-  "price": 247000,
-  "bedrooms": 4,
-  "postcode": "EH22 1SB",
-  "address": "3 Harelaw, Development with Full Planning, Shawfair, Danderhall, Edinburgh",
-  "detached": false,
-  "floor_area_m2": 275,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "EH22",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "house",
-  "kind": "plot",
-  "fetched": "2026-12-17",
-  "first_seen": "2026-12-17",
-  "active": true,
-  "excluded": null
- },
- "auc-futurepropertyauctions-14478747": {
-  "id": "auc-futurepropertyauctions-14478747",
-  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14478747",
-  "title": "Plot / land at auction",
-  "lat": 55.87325549005081,
-  "lng": -3.2098054277862453,
-  "price": 121000,
-  "bedrooms": 4,
-  "postcode": "EH10 7DX",
-  "address": "Plot 6 West of Boghall Farmhouse, Biggar Rd, Edinburgh",
-  "detached": false,
-  "plot_parsed": true,
-  "parser_version": 4,
-  "garage": false,
-  "district": "EH10",
-  "source": "auction",
-  "auction": {
-   "house": "Future Property Auctions",
-   "date": "2026-12-17",
-   "basis": "Guide price"
-  },
-  "flags": [
-   "needs_work"
-  ],
-  "property_type": "detached",
-  "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-17",
   "active": true,
   "excluded": null
@@ -1458,7 +771,7 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "flags": [
@@ -1466,7 +779,7 @@
   ],
   "property_type": "detached",
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-17",
   "active": true,
   "excluded": null
@@ -1488,11 +801,11 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "kind": "plot",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-17",
   "active": false,
   "excluded": "district TD2"
@@ -1500,7 +813,7 @@
  "auc-futurepropertyauctions-14514855": {
   "id": "auc-futurepropertyauctions-14514855",
   "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14514855",
-  "title": "2 bed property at auction",
+  "title": "2 bed apartment at auction",
   "lat": 55.967325,
   "lng": -3.173257,
   "price": 900000,
@@ -1515,16 +828,17 @@
   "source": "auction",
   "auction": {
    "house": "Future Property Auctions",
-   "date": "2026-12-17",
+   "date": "2027-01-14",
    "basis": "Guide price"
   },
   "flags": [
    "needs_work"
   ],
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-17",
-  "active": true,
-  "excluded": null
+  "active": false,
+  "excluded": "flat",
+  "property_type": "apartment"
  },
  "auc-auctionhouse-155355": {
   "id": "auc-auctionhouse-155355",
@@ -1547,9 +861,269 @@
    "basis": "Guide price"
   },
   "property_type": "flat",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "first_seen": "2026-12-17",
   "active": false,
   "excluded": "flat"
+ },
+ "auc-futurepropertyauctions-14474310": {
+  "id": "auc-futurepropertyauctions-14474310",
+  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14474310",
+  "title": "Plot / land at auction",
+  "lat": 55.773325,
+  "lng": -2.8491394,
+  "price": 2000,
+  "postcode": "TD2 6PU",
+  "address": "Plot 6 Hartside Wood, Lauder, Scottish Borders",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "TD2",
+  "source": "auction",
+  "auction": {
+   "house": "Future Property Auctions",
+   "date": "2027-01-14",
+   "basis": "Guide price"
+  },
+  "kind": "plot",
+  "fetched": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "active": false,
+  "excluded": "district TD2"
+ },
+ "auc-futurepropertyauctions-14520720": {
+  "id": "auc-futurepropertyauctions-14520720",
+  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14520720",
+  "title": "3 bed terraced at auction",
+  "lat": 55.862401,
+  "lng": -3.5540047,
+  "price": 99000,
+  "bedrooms": 3,
+  "postcode": "EH55 8TX",
+  "address": "50 Polbeth Crescent, Polbeth, West Lothian",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH55",
+  "source": "auction",
+  "auction": {
+   "house": "Future Property Auctions",
+   "date": "2027-01-14",
+   "basis": "Guide price"
+  },
+  "flags": [
+   "needs_work"
+  ],
+  "property_type": "terraced",
+  "fetched": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "active": false,
+  "excluded": "district EH55"
+ },
+ "auc-futurepropertyauctions-14488165": {
+  "id": "auc-futurepropertyauctions-14488165",
+  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14488165",
+  "title": "Plot / land at auction",
+  "lat": 55.894172,
+  "lng": -3.1623191,
+  "price": 295000,
+  "postcode": "EH17 8BJ",
+  "address": "Site at Burdiehouse Road, Edinburgh",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH17",
+  "source": "auction",
+  "auction": {
+   "house": "Future Property Auctions",
+   "date": "2027-01-14",
+   "basis": "Guide price"
+  },
+  "flags": [
+   "needs_work"
+  ],
+  "property_type": "flat",
+  "kind": "plot",
+  "fetched": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "active": true,
+  "excluded": null
+ },
+ "auc-futurepropertyauctions-13894610": {
+  "id": "auc-futurepropertyauctions-13894610",
+  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=13894610",
+  "title": "Plot / land at auction",
+  "lat": 55.618296949185996,
+  "lng": -2.814861740228265,
+  "price": 95000,
+  "bedrooms": 2,
+  "postcode": "TD1 1PB",
+  "address": "Land at Burnmill, Roxburgh Street, Galashiels",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "TD1",
+  "source": "auction",
+  "auction": {
+   "house": "Future Property Auctions",
+   "date": "2027-01-28",
+   "basis": "Guide price"
+  },
+  "plot_acres": 0.28,
+  "flags": [
+   "needs_work"
+  ],
+  "kind": "plot",
+  "fetched": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "active": false,
+  "excluded": "district TD1"
+ },
+ "auc-futurepropertyauctions-14520261": {
+  "id": "auc-futurepropertyauctions-14520261",
+  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14520261",
+  "title": "Plot / land at auction",
+  "lat": 55.965539,
+  "lng": -2.5536176,
+  "price": 210000,
+  "bedrooms": 3,
+  "postcode": "EH42 1XY",
+  "address": "Plots 7-10 Little Spott Development Site with Planning, Dunbar",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH42",
+  "source": "auction",
+  "auction": {
+   "house": "Future Property Auctions",
+   "date": "2027-01-14",
+   "basis": "Guide price"
+  },
+  "kind": "plot",
+  "fetched": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "active": true,
+  "excluded": null
+ },
+ "auc-futurepropertyauctions-14501816": {
+  "id": "auc-futurepropertyauctions-14501816",
+  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14501816",
+  "title": "house at auction",
+  "lat": 55.616795,
+  "lng": -2.8081682,
+  "price": 108000,
+  "postcode": "TD1 1BA",
+  "address": "58 Tenanted Investment, Channel Street,, Galashiels",
+  "detached": false,
+  "floor_area_m2": 105,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "TD1",
+  "source": "auction",
+  "auction": {
+   "house": "Future Property Auctions",
+   "date": "2027-01-14",
+   "basis": "Guide price"
+  },
+  "property_type": "house",
+  "fetched": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "active": false,
+  "excluded": "bedrooms unknown"
+ },
+ "auc-futurepropertyauctions-14525106": {
+  "id": "auc-futurepropertyauctions-14525106",
+  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14525106",
+  "title": "3 bed semi-detached at auction",
+  "lat": 55.471725,
+  "lng": -2.5480171,
+  "price": 55000,
+  "bedrooms": 3,
+  "postcode": "TD8 6JY",
+  "address": "15 Howden Crescent, Jedburgh, Scottish Borders",
+  "detached": false,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "TD8",
+  "source": "auction",
+  "auction": {
+   "house": "Future Property Auctions",
+   "date": "2027-01-14",
+   "basis": "Guide price"
+  },
+  "property_type": "semi-detached",
+  "fetched": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "active": false,
+  "excluded": "district TD8"
+ },
+ "auc-futurepropertyauctions-14115406": {
+  "id": "auc-futurepropertyauctions-14115406",
+  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=14115406",
+  "title": "property at auction",
+  "lat": 55.93722100240695,
+  "lng": -2.9617034399505626,
+  "price": 9000,
+  "postcode": "EH33 2LB",
+  "address": "Portfolio of Sites at West Windygoul Gardens, Tranent",
+  "detached": false,
+  "floor_area_m2": 238,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH33",
+  "source": "auction",
+  "auction": {
+   "house": "Future Property Auctions",
+   "date": "2027-01-07",
+   "basis": "Guide price"
+  },
+  "plot_acres": 0.06,
+  "flags": [
+   "needs_work"
+  ],
+  "fetched": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "active": false,
+  "excluded": "bedrooms unknown"
+ },
+ "auc-futurepropertyauctions-9948621": {
+  "id": "auc-futurepropertyauctions-9948621",
+  "url": "https://www.futurepropertyauctions.co.uk/property_details.asp?id=9948621",
+  "title": "Plot / land at auction",
+  "lat": 55.932637,
+  "lng": -3.4697887,
+  "price": 73000,
+  "bedrooms": 4,
+  "postcode": "EH52 5QR",
+  "address": "Plot 2 Station Road Development Plot, Broxburn, West Lothian",
+  "detached": false,
+  "floor_area_m2": 387,
+  "plot_parsed": true,
+  "parser_version": 4,
+  "garage": false,
+  "district": "EH52",
+  "source": "auction",
+  "auction": {
+   "house": "Future Property Auctions",
+   "date": "2027-01-28",
+   "basis": "Guide price"
+  },
+  "flags": [
+   "needs_work"
+  ],
+  "property_type": "detached",
+  "kind": "plot",
+  "fetched": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "active": true,
+  "excluded": null
  }
 }
